@@ -1,0 +1,12 @@
+{
+  "raw_rows": 340249,
+  "excluded": {
+    "cancelled, not delivered": 8661,
+    "duplicate: same order, different source/city text": 2569,
+    "duplicate: exact copy": 1133,
+    "test order": 900
+  },
+  "refund_rows_kept_separately": 10005,
+  "clean_delivered_orders": 316981,
+  "reconciles": true
+}

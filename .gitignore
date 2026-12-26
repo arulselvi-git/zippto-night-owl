@@ -1,0 +1,13 @@
+# Dataset: redistribution permission is not stated, so never commit it
+data/
+# Row-level outputs, caches, environments, secrets
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+*.pem
+*.key
+*.zip
+*.duckdb
+.DS_Store

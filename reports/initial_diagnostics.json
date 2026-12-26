@@ -1,0 +1,58 @@
+{
+  "order_rows": 340249,
+  "status_counts": {
+    "DELIVERED": 321328,
+    "REFUNDED": 10128,
+    "CANCELLED": 8793
+  },
+  "source_counts": {
+    "app": 238025,
+    "legacy_pos": 102224
+  },
+  "utc_stamped_rows": 102224,
+  "rows_breaking_timezone_rule": 0,
+  "exact_duplicate_rows": 1133,
+  "duplicate_order_id_rows": 3702,
+  "test_rows": 917,
+  "city_spellings": {
+    "Bengaluru": 80300,
+    "Mumbai": 72839,
+    "Gurugram": 42640,
+    "Hyderabad": 42111,
+    "Bombay": 15687,
+    "mumbai": 15577,
+    "bengaluru ": 11624,
+    "Bangalore": 11578,
+    "BLR": 11501,
+    "Gurgaon": 9228,
+    "gurugram": 9088,
+    "hyderabad ": 9041,
+    "Hyd": 9035
+  },
+  "unmapped_city_rows": 0,
+  "missing_delivered_minutes_by_status": {
+    "REFUNDED": 10128,
+    "CANCELLED": 8793
+  },
+  "invalid_amounts": {
+    "non_numeric_gmv": 0,
+    "non_refund_gmv_not_positive": 0,
+    "refund_gmv_not_negative": 0
+  },
+  "orphan_foreign_keys": {
+    "store_id": 0,
+    "rider_id": 0,
+    "customer_id (test account only expected)": 917
+  },
+  "refund_rows_without_delivered_order": 0,
+  "cost_sheet": {
+    "gross_margin_on_goods": 0.22,
+    "packaging_cost_per_order": 7.0,
+    "night_store_cost_per_store_per_night_inr": 2300.0,
+    "notes": "Net revenue = 22% of (GMV - discount) + delivery fee. Night store cost applies to night-enabled stores for every night (00:00-04:00 IST) since launch, spread over that store-night's orders."
+  },
+  "experiment_groups": {
+    "free_delivery": 21098,
+    "control": 20902
+  }
+}
